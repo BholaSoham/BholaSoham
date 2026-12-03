@@ -17,7 +17,7 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-I'm an **aspiring Full-Stack Developer** who enjoys programming, building things from scratch, and turning ideas into working software. From crafting interactive web experiences to developing backend systems and exploring AI-powered applications, I love the entire process of bringing ideas to life.
+I'm an aspiring Full-Stack Developer who enjoys programming, building things from scratch, and turning ideas into working software. From crafting interactive web experiences to developing backend systems and exploring AI-powered applications, I love the entire process of bringing ideas to life.
 
 - 💻 Passionate about programming, software development, and learning new technologies.
 - 🚀 Building projects across the stack with **Python, JavaScript, React, Next.js, Node.js, FastAPI, and SQL**.
